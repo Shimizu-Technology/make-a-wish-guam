@@ -11,6 +11,7 @@ class UserInviteEmailService
       response = Resend::Emails.send(
         {
           from: from_email,
+          reply_to: ApplicationMailer.default_reply_to_email,
           to: user.email,
           subject: "You're invited to the Make-A-Wish Guam #{role_label == 'volunteer' ? 'team' : 'admin'}",
           html: invite_html(user: user, invited_by: invited_by, role_label: role_label)
