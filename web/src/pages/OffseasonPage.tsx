@@ -16,7 +16,7 @@ export function OffseasonPage({ onRetry }: { onRetry?: () => void }) {
             The May 2, 2026 Golf for Wishes event is complete and online registration is closed. We are grateful to the golfers, sponsors, volunteers, and supporters who made the day possible.
           </p>
           <div className="mt-9 flex flex-col items-start gap-3 sm:flex-row">
-            <a href="https://wish.org/guam" target="_blank" rel="noopener noreferrer" className="inline-flex w-fit items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-[#0057B8] transition hover:bg-blue-50">
+            <a href="https://wish.org/guamcnmi" target="_blank" rel="noopener noreferrer" className="inline-flex w-fit items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-[#0057B8] transition hover:bg-blue-50">
               Visit Make-A-Wish Guam & CNMI <ExternalLink size={17} />
             </a>
             {onRetry ? <button type="button" onClick={onRetry} className="inline-flex items-center gap-2 rounded-lg border border-white/40 px-6 py-3 font-semibold text-white hover:bg-white/10"><RefreshCw size={17} /> Check services again</button> : null}
@@ -45,7 +45,7 @@ export function OffseasonPage({ onRetry }: { onRetry?: () => void }) {
         <div className="mt-12 rounded-3xl bg-[#0057B8] px-6 py-10 text-center text-white sm:px-10">
           <h2 className="text-3xl font-bold">Want to hear about the next event?</h2>
           <p className="mx-auto mt-3 max-w-2xl text-white/80">Follow Make-A-Wish Guam & CNMI through the official chapter website for the latest event announcements.</p>
-          <a href="https://wish.org/guam" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-[#0057B8] hover:bg-blue-50">See chapter updates <ExternalLink size={17} /></a>
+          <a href="https://wish.org/guamcnmi" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex items-center gap-2 rounded-lg bg-white px-6 py-3 font-semibold text-[#0057B8] hover:bg-blue-50">See chapter updates <ExternalLink size={17} /></a>
         </div>
       </section>
 
